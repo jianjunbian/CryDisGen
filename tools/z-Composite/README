@@ -1,0 +1,10 @@
+USAGE:
+
+./Composite:
+
+  To create an atomic composite model with a NiCoCr-based matrix and a spherical B2-phase inclusion
+  
+./FCC-matrix_NiCoCr:
+
+  To create an atomic model of a NiCoCr-based matrix
+
